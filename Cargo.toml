@@ -1,0 +1,18 @@
+[package]
+name = "gaaius-evm"
+version = "0.1.0"
+edition = "2021"
+authors = ["GAAIUS Contributors"]
+description = "GAAIUS MEGACHAIN Ethereum VM Engine - modular, open-source, enterprise blockchain EVM logic."
+license = "Apache-2.0"
+repository = "https://github.com/GAAIUS/gaaius-evm"
+keywords = ["blockchain", "evm", "ethereum", "gaaius", "vm"]
+
+[dependencies]
+
+sha2 = "0.10"
+hex = "0.4"
+
+[lib]
+name = "gaaius_evm"
+path = "src/lib.rs"
